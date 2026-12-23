@@ -11,6 +11,7 @@ dependencies = [
     "dataclasses>=0.8",
     "datasets>=5.2.0",
     "numpy>=2.5.5",
+    "opencv-python>=5.1.0.95",
     "pillow>=13.0.0",
     "pytest>=9.2.0",
     "python-dotenv>=1.2.4",
