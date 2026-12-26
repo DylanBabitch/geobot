@@ -1,2 +1,3 @@
 .env
-ml/data/datasets--everettshen--StreetView360AtoZ
+/data/
+__pycache__/
