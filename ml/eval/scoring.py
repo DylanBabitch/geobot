@@ -15,7 +15,7 @@ def calculate_haversine(guess: Coordinate, actual: Coordinate) -> float:
     lat1 = math.radians(guess.latitude)
     lat2 = math.radians(actual.latitude)
 
-    d_lat = math.radians(lat2 - lat1)
+    d_lat = lat2 - lat1
     d_long = math.radians(actual.longitude - guess.longitude)
 
     a = (math.sin(d_lat / 2) ** 2) + math.cos(lat1) * math.cos(lat2) * (math.sin(d_long / 2) ** 2)

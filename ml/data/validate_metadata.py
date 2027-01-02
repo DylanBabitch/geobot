@@ -14,6 +14,8 @@ OUTPUT_DIR = PROJECT_ROOT / "data" / "validated"
 def main():
 
     for split in ["train", "test"]:
+        if (OUTPUT_DIR / f"{split}_validated.parquet").exists():
+            continue
 
         report = validate_metadata(
             manifest_path=MANIFEST_DIR / f"{split}.parquet",

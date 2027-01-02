@@ -1,0 +1,41 @@
+{
+  "cpu": ": AMD Ryzen AI 7 PRO 350 w/ Radeon 860M",
+  "available_ram": 10618744832,
+  "torch": "2.16.0+cpu",
+  "polars": "2.2.0",
+  "resolution": 224,
+  "images": 10000,
+  "invalid_rate": 0.0,
+  "read_ms": 0.1510407807411203,
+  "decode_ms": 2.0682449919631725,
+  "preprocess_ms": 3.0629853193302163,
+  "warmup": 16,
+  "runs": [
+    {
+      "batch": 128,
+      "workers": 8,
+      "prefetch": 2,
+      "measured": 7952,
+      "sampled_peak_tree_rss_bytes": 4791816192,
+      "ips": 590.4601353638009,
+      "load_mean_ms": 59.82527352332707,
+      "load_median_ms": 2.5402910105185583,
+      "load_p95_ms": 364.0167984005528,
+      "forward_ms": 90.78559020648726,
+      "peak_parent_kib": 1085212
+    }
+  ],
+  "fastest": {
+    "batch": 128,
+    "workers": 8,
+    "prefetch": 2,
+    "measured": 7952,
+    "sampled_peak_tree_rss_bytes": 4791816192,
+    "ips": 590.4601353638009,
+    "load_mean_ms": 59.82527352332707,
+    "load_median_ms": 2.5402910105185583,
+    "load_p95_ms": 364.0167984005528,
+    "forward_ms": 90.78559020648726,
+    "peak_parent_kib": 1085212
+  }
+}
